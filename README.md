@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/niroj-systems.svg" alt="Niroj Gautam — Information Technology, building across software, machine learning and AI, agent systems, cybersecurity, and ICT infrastructure" width="100%" />
+  <img src="./assets/niroj-banner-v2.svg" alt="Niroj Gautam — Information Technology, building across software, machine learning and AI, agent systems, cybersecurity, and ICT infrastructure" width="100%" />
 </p>
 
 <p align="center">
