@@ -39,13 +39,3 @@ My Predictive Maintenance team trained a Gradient Boosting model and tracked exp
 
 `Python` · `JavaScript` · `TypeScript` · `React` · `PHP` · `Java` · `SQL` · `FastAPI` · `MCP` · `MLflow` · `Kubeflow` · `Linux` · `AWS` · `Docker` · `Networking` · `Cybersecurity`
 
----
-
-<p align="center">
-  <a href="https://nirojgautam.com.np/">Explore the portfolio</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/NirojG">Find me on GitHub</a>
-  &nbsp;·&nbsp;
-  <a href="https://fi.linkedin.com/in/nirojgautam">Connect on LinkedIn</a>
-</p>
-
