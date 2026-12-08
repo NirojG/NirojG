@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+  <title id="title">Niroj Gautam — software, ML and AI, agents, infrastructure, and cybersecurity</title>
+  <desc id="desc">A systems map showing model training connected to an agent and MCP tools, backend services, deployment, and security.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101821"/><stop offset="1" stop-color="#152b3b"/></linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9cdcff"/><stop offset="1" stop-color="#67c4e7"/></linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9bf0d1"/><stop offset="1" stop-color="#5ed4af"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#d7f0ff" stroke-opacity=".035" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="1200" height="430" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="430" rx="28" fill="url(#grid)"/>
+  <circle cx="1090" cy="30" r="210" fill="#56b8d5" opacity=".055"/>
+  <circle cx="525" cy="420" r="230" fill="#79dfbd" opacity=".035"/>
+  <path d="M48 54h38" stroke="#82e2c6" stroke-width="3" stroke-linecap="round"/>
+  <text x="100" y="60" fill="#a9bfce" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="15" letter-spacing="3">NIROJ GAUTAM  /  INFORMATION TECHNOLOGY</text>
+  <text x="64" y="145" fill="#f2f7fa" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="55" font-weight="650" letter-spacing="-2">I build across</text>
+  <text x="64" y="211" fill="url(#blue)" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="59" font-weight="700" letter-spacing="-2.5">software + systems.</text>
+  <text x="68" y="257" fill="#c0ced8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">ML &amp; AI  ·  agent systems  ·  cybersecurity  ·  ICT infrastructure</text>
+  <text x="68" y="302" fill="#8399a8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">From model training and MCP tools to backend engineering and deployment.</text>
+  <rect x="64" y="344" width="405" height="1" fill="#b7d5e0" opacity=".2"/>
+  <text x="68" y="378" fill="#8fa6b3" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="13" letter-spacing="1.2">HELSINKI, FINLAND  ·  HAAGA-HELIA UAS</text>
+  <rect x="670" y="91" width="468" height="286" rx="22" fill="#0c141c" fill-opacity=".52" stroke="#d5edf5" stroke-opacity=".15"/>
+  <text x="702" y="124" fill="#87a0ae" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="12" letter-spacing="2">A PROJECT, END TO END</text>
+  <path d="M788 190h72m88 0h62m-106 36v28m-108 50h84m88 0h80" fill="none" stroke="#70cdbb" stroke-width="2" stroke-opacity=".65"/>
+  <path d="M860 190h18m134 0h10M826 305h18m154 0h10" fill="none" stroke="#a4d9e7" stroke-width="3" stroke-linecap="round"/>
+  <rect x="704" y="156" width="156" height="68" rx="13" fill="#162c3a" stroke="#7dc7e3" stroke-opacity=".65"/>
+  <circle cx="727" cy="180" r="7" fill="url(#blue)"/>
+  <text x="744" y="184" fill="#e9f4f8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="650">Model training</text>
+  <text x="720" y="207" fill="#91a8b7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">Gradient Boosting</text>
+  <rect x="878" y="156" width="224" height="68" rx="13" fill="#17352f" stroke="#71d8b8" stroke-opacity=".75"/>
+  <circle cx="901" cy="180" r="7" fill="url(#green)"/>
+  <text x="918" y="184" fill="#edfff8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="650">Agent harness + MCP</text>
+  <text x="894" y="207" fill="#9ccabe" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">Tools · validation · orchestration</text>
+  <rect x="878" y="254" width="224" height="62" rx="13" fill="#1c2837" stroke="#a8bfd3" stroke-opacity=".45"/>
+  <circle cx="901" cy="277" r="7" fill="#a8c9dc"/>
+  <text x="918" y="281" fill="#eaf3f8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="650">Backend + deployment</text>
+  <text x="894" y="301" fill="#98aab8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">Services · hosting · operations</text>
+  <rect x="704" y="274" width="156" height="62" rx="13" fill="#19282d" stroke="#84d9c0" stroke-opacity=".48"/>
+  <circle cx="727" cy="297" r="7" fill="#86e0c3"/>
+  <text x="744" y="301" fill="#e9f7f2" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14" font-weight="650">Security</text>
+  <text x="720" y="322" fill="#a0bcb2" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">Designed into the system</text>
+  <rect x="680" y="394" width="9" height="9" rx="4.5" fill="#78dfbf"/>
+  <text x="698" y="403" fill="#9eb2bd" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="11" letter-spacing="1">BUILD  /  CONNECT  /  DEPLOY  /  SECURE</text>
+</svg>
+
