@@ -12,7 +12,7 @@
 
 ## The work, in context
 
-I study **Information Technology at Haaga-Helia University of Applied Sciences** in Helsinki. I move between building applications, connecting ML models to useful tools, deploying the pieces behind them, and thinking about the security of the whole system.
+I study **Information Technology at Haaga-Helia University of Applied Sciences** in Helsinki, with a focus on ICT infrastructure and cloud services. I build full-stack software systems, automate workflows, contribute to ML model training, and develop MCP tools and supporting infrastructure. My work brings together software engineering, machine learning, agentic AI, cloud and systems operations, and cybersecurity.
 
 ## Projects to explore
 
